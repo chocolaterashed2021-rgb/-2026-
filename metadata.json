@@ -1,0 +1,7 @@
+{
+  "name": "Customs Vision - Dubai Customs Strategic Advisor",
+  "description": "An AI-driven strategic platform for Dubai Customs, integrating global analytics, geopolitical risks, and supply chain data into operational insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
